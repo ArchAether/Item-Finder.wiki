@@ -1,5 +1,5 @@
-Welcome to the Game-Wiki-Client wiki!
-# Game-Wiki-Client
+Welcome to the Item-Finder wiki!
+# Item-Finder
 A front-end template designed to allow users to find information about a video game!
 
 # Sitemap
