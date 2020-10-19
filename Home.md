@@ -28,7 +28,7 @@ The information provided should include:
 - What maps the enemy appears on. (This should serve as a link to the corresponding Maps page)
 - The Enemy's droptable. (In most games, defeating an enemy provides some sort of bonus to the player. Often times, the rewards are given randomly from a list of possible drops. We refer to this list as a droptable). This should link to the Iems page
 
-## Items Page
+## [Items Component](https://github.com/ArchAether/Item-Finder/wiki/Items-Component)
 This page will display all the items that are obtainable in the game. Links should be created when there are references to the other pages.
 
 The information this page should have include the following:
